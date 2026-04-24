@@ -14,6 +14,7 @@ import {
 } from "recharts";
 import Layout from "../components/Layout";
 
+
 function ProgressPage() {
   const [tasks, setTasks] = useState([]);
 
@@ -30,7 +31,7 @@ function ProgressPage() {
       console.log(err.message);
     }
   }, []);
-  
+
 
   useEffect(() => {
     fetchTasks();
