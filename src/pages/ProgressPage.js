@@ -30,6 +30,7 @@ function ProgressPage() {
       console.log(err.message);
     }
   }, []);
+  
 
   useEffect(() => {
     fetchTasks();
